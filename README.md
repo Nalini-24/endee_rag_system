@@ -176,7 +176,9 @@ HuggingFace Transformers
 FLAN-T5 (google/flan-t5-small)
 
 Docker
+🔍 **Endee Use Case in This Project**
 
+In this system, Endee serves as the core semantic retrieval engine powering the RAG pipeline. All document chunks are converted into 384-dimensional embeddings using SentenceTransformers and stored inside an Endee index configured with cosine similarity. When a user submits a question, the query is embedded and searched against the stored vectors using Endee’s high-performance similarity search. The top-k most relevant chunks are retrieved and passed to the language model for grounded response generation. By handling vector indexing, storage, and efficient nearest-neighbor retrieval, Endee enables fast, scalable semantic search and ensures that the generated answers are contextually accurate and strictly based on indexed knowledge.
 🔍 **Core Features**
 
 ✔ Semantic similarity search
