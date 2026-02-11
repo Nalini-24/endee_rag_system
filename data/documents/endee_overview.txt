@@ -1,0 +1,20 @@
+Endee is an open-source vector database designed for high-performance semantic search and retrieval.
+It allows developers to store, index, and query high-dimensional embeddings efficiently.
+Vector databases are essential for modern AI systems that rely on semantic similarity rather than keyword matching.
+
+Endee supports use cases such as retrieval augmented generation, recommendation systems,
+semantic search engines, and agent-based AI workflows.
+By leveraging vector similarity, Endee can retrieve contextually relevant data even when
+exact keywords are not present in the query.
+
+In a RAG pipeline, Endee is used to store document embeddings.
+When a user submits a query, the query is converted into an embedding and compared
+against stored vectors to retrieve the most relevant document chunks.
+These chunks are then passed to a language model to generate a grounded and accurate response.
+
+Endee is optimized for scalability and performance.
+It can handle large datasets with millions of vectors while maintaining low latency.
+This makes it suitable for enterprise-scale AI applications.
+
+Compared to traditional databases, vector databases like Endee enable semantic understanding.
+They are a foundational component of modern AI architectures.

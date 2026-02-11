@@ -1,0 +1,2 @@
+Endee is a vector database used for efficient semantic search.
+It supports fast similarity search and retrieval.

@@ -1,0 +1,5 @@
+sentence-transformers==2.6.1
+transformers==4.38.2
+torch
+endee==0.1.10
+requests
