@@ -1,28 +1,23 @@
-Endee-Powered RAG System
+**Endee-Powered RAG System**
 
 Semantic Search & Grounded Question Answering using Endee Vector Database
 
-🚀 Project Overview
+🚀 **Project Overview**
 
 This project implements a Retrieval-Augmented Generation (RAG) system powered by the Endee Vector Database.
 
 The system enables:
 
-Document ingestion from a text file
-
-Embedding generation using SentenceTransformers
-
-Storage of embeddings in Endee
-
-Semantic similarity search using cosine distance
-
-Grounded answer generation using FLAN-T5
-
-Hallucination prevention using similarity thresholding
+-Document ingestion from a text file
+-Embedding generation using SentenceTransformers
+-Storage of embeddings in Endee
+-Semantic similarity search using cosine distance
+-Grounded answer generation using FLAN-T5
+-Hallucination prevention using similarity thresholding
 
 This project demonstrates a practical AI/ML application where vector search is the core component of the architecture.
 
-🎯 Problem Statement
+🎯 **Problem Statement**
 
 Traditional keyword-based search systems fail to understand semantic meaning.
 
@@ -42,7 +37,7 @@ A language model generates answers only from retrieved context
 
 Irrelevant questions are safely rejected
 
-🏗 System Architecture
+🏗 **System Architecture**
 User Question
         ↓
 SentenceTransformer (Embedding Model)
@@ -56,7 +51,7 @@ Similarity Threshold Filtering (0.55)
 FLAN-T5 (LLM)
         ↓
 Grounded Answer OR "I don't know"
-🧠 Why Endee?
+🧠 **Why Endee?**
 
 Endee is used as the primary vector database because it provides:
 
@@ -80,7 +75,7 @@ Vector storage
 
 Top-k similarity retrieval
 
-📂 Project Structure
+📂** Project Structure**
 endee-rag-system/
 │
 ├── app/
@@ -182,7 +177,7 @@ FLAN-T5 (google/flan-t5-small)
 
 Docker
 
-🔍 Core Features
+🔍 **Core Features**
 
 ✔ Semantic similarity search
 ✔ Vector-based retrieval
@@ -191,7 +186,7 @@ Docker
 ✔ Dockerized vector database
 ✔ Modular Python architecture
 
-📌 Example Use Cases
+📌 **Example Use Cases**
 
 This system can be extended for:
 
